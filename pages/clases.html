@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disciplinas y Horarios - TargaryenGIM</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/estilo.css">
+</head>
+<body>
+
+    <!-- Navegación -->
+    <header class="navbar">
+    <div class="logo">Targaryen<span>GIM</span></div>
+    
+    <!-- Botón Hamburguesa para Móvil -->
+    <button class="menu-toggle" id="mobile-menu-btn" aria-label="Abrir menú">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <nav class="nav-container" id="nav-menu">
+        <ul class="nav-links">
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="#">Clases</a></li>
+            <li><a href="./planes.html">Planes</a></li>
+            <li><a href="./contacto.html">Contacto</a></li>
+        </ul>
+        
+    </nav>
+</header>
+
+    <main class="page-content">
+        <section class="page-header">
+            <h1>Nuestras Clases</h1>
+            <p>Elegí tu disciplina y desafiá tus límites físicos.</p>
+        </section>
+
+        <!-- Grilla Detallada de Clases -->
+<section class="classes-detail-grid">
+    <!-- Tarjeta Crossfit -->
+    <div class="class-card-visual" style="background-image: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.85)), url('../img/crosfit1.jpg');">
+        <div class="class-card-content">
+            <span class="tag-category">Alta Intensidad</span>
+            <h2>Furia Crossfit</h2>
+            <p>Clases basadas en movimientos funcionales constantemente variados. Ideal para potenciar fuerza y triturar grasa.</p>
+            <div class="instructor-badge">
+                <span class="instructor-title">Coach</span>
+                <span class="instructor-name">Eric Stark</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Tarjeta Spinning -->
+    <div class="class-card-visual" style="background-image: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.85)), url('../img/spining.jpg');">
+        <div class="class-card-content">
+            <span class="tag-category spinning">Cardio Rítmico</span>
+            <h3>Spinning</h3>
+            <p>Sesiones de ciclismo indoor de alta resistencia. Trabajo cardiovascular óptimo acompañado de ritmos explosivos.</p>
+            <div class="instructor-badge">
+                <span class="instructor-title">Coach</span>
+                <span class="instructor-name">Daenerys Hill</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Tarjeta Boxeo -->
+    <div class="class-card-visual" style="background-image: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.85)), url('../img/crosfit.jpg');">
+        <div class="class-card-content">
+            <span class="tag-category box">Contacto & Fuerza</span>
+            <h3>Cardio & Box</h3>
+            <p>Fusión de técnicas de boxeo tradicional con entrenamiento aeróbico. Descargá estrés y mejorá tu agilidad.</p>
+            <div class="instructor-badge">
+                <span class="instructor-title">Coach</span>
+                <span class="instructor-name">Khal Drogo</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+                <!-- Tabla Visual de Horarios -->
+        <section class="timetable-section">
+            <h2>Cronograma de Batalla</h2>
+            <div class="table-responsive">
+                <table class="timetable">
+                    <thead>
+                        <tr>
+                            <th>Horario</th>
+                            <th>Lunes</th>
+                            <th>Martes</th>
+                            <th>Miércoles</th>
+                            <th>Jueves</th>
+                            <th>Viernes</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="time">08:00 - 09:30</td>
+                            <td class="event-box">Furia Crossfit</td>
+                            <td>—</td>
+                            <td class="event-box">Furia Crossfit</td>
+                            <td>—</td>
+                            <td class="event-box">Furia Crossfit</td>
+                        </tr>
+                        <tr>
+                            <td class="time">10:00 - 11:00</td>
+                            <td>—</td>
+                            <td class="event-box spinning">Spinning</td>
+                            <td>—</td>
+                            <td class="event-box spinning">Spinning</td>
+                            <td>—</td>
+                        </tr>
+                        <tr>
+                            <td class="time">18:00 - 19:30</td>
+                            <td class="event-box box">Cardio & Box</td>
+                            <td class="event-box">Furia Crossfit</td>
+                            <td class="event-box box">Cardio & Box</td>
+                            <td class="event-box">Furia Crossfit</td>
+                            <td class="event-box box">Cardio & Box</td>
+                        </tr>
+                        <tr>
+                            <td class="time">20:00 - 21:00</td>
+                            <td class="event-box spinning">Spinning</td>
+                            <td class="event-box box">Cardio & Box</td>
+                            <td class="event-box spinning">Spinning</td>
+                            <td class="event-box box">Cardio & Box</td>
+                            <td>—</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Fuerte e Institucional -->
+<footer class="main-footer">
+    <div class="footer-container">
+        <!-- Columna 1: Branding -->
+        <div class="footer-col branding">
+            <div class="logo">Targaryen<span>GIM</span></div>
+            <p>Forjando la mejor versión de nuestros atletas desde 2026. Fuerza, disciplina y superación absoluta.</p>
+        </div>
+        
+        <!-- Columna 2: Enlaces Rápidos -->
+        <div class="footer-col links">
+            <h4>Navegación</h4>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="clases.html">Clases</a></li>
+                <li><a href="planes.html">Planes</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </div>
+        
+        <!-- Columna 3: Horarios -->
+        <div class="footer-col hours">
+            <h4>Horarios de Forja</h4>
+            <ul>
+                <li>Lunes a Viernes: 06:00 - 22:00</li>
+                <li>Sábados: 08:00 - 18:00</li>
+                <li>Domingos y Feriados: Cerrado</li>
+            </ul>
+        </div>
+        
+        <!-- Columna 4: Contacto directo -->
+        <div class="footer-col info">
+            <h4>Sede Central</h4>
+            <p>Av. Siempre Viva 742, Martínez</p>
+            <p>Tel: +54 11 4567-8910</p>
+            <p>Email: info@targaryengim.com</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 TargaryenGIM. Fuerza y Fuego. Todos los derechos reservados.</p>
+    </div>
+</footer>
+<script src="../js/script.js"></script>
+</body>
+</html>
